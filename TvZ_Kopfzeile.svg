@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 32" width="700" height="32">
+  <!-- TvZ wordmark -->
+  <text x="0" y="22" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#1a1a2e">TvZ</text>
+  <!-- thin rule under TvZ -->
+  <rect x="0" y="26" width="32" height="1" fill="#1a1a2e" opacity="0.2"/>
+  <!-- vertical divider -->
+  <line x1="46" y1="4" x2="46" y2="28" stroke="#1a1a2e" stroke-width="0.8" opacity="0.2" fill="none"/>
+  <!-- subtitle text -->
+  <text x="58" y="16" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#64748b">Intels Verlust der technologischen Führungsposition · Maturaarbeit 2025/26</text>
+  <text x="58" y="27" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8" fill="#94a3b8">Kantonsschule Ausserschwyz · Wirtschaft &amp; Recht · Herr Diriwächter</text>
+  <!-- right: name -->
+  <text x="700" y="22" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#64748b" text-anchor="end">Timothy van Zanten</text>
+</svg>
